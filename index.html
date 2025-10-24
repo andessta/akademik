@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portal Pengembangan Kompetensi Diri</title>
+  <style>
+    /* Reset dasar */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Poppins", sans-serif;
+    }
+
+    body {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-direction: column;
+      background: linear-gradient(
+          rgba(0, 80, 0, 0.4),
+          rgba(0, 80, 0, 0.6)
+        ),
+        url('https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=1920&q=80');
+      background-position: center;
+      background-size: cover;
+      background-repeat: no-repeat;
+      text-align: center;
+      color: #fff;
+      padding: 20px;
+    }
+
+    h1 {
+      font-size: 1.8rem;
+      max-width: 800px;
+      line-height: 1.5;
+      margin-bottom: 30px;
+      text-shadow: 1px 1px 3px rgba(0,0,0,0.5);
+    }
+
+    .button-container {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 15px;
+      justify-content: center;
+    }
+
+    .btn {
+      background-color: #2e8b57;
+      color: white;
+      border: none;
+      padding: 12px 25px;
+      border-radius: 30px;
+      font-size: 1rem;
+      cursor: pointer;
+      transition: all 0.3s ease;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+      text-decoration: none;
+    }
+
+    .btn:hover {
+      background-color: #3cb371;
+      transform: translateY(-2px);
+    }
+
+    footer {
+      position: absolute;
+      bottom: 15px;
+      font-size: 0.85rem;
+      color: rgba(255,255,255,0.8);
+    }
+
+    /* Responsif untuk perangkat kecil */
+    @media (max-width: 768px) {
+      h1 {
+        font-size: 1.4rem;
+        margin-bottom: 25px;
+      }
+      .btn {
+        width: 80%;
+        max-width: 250px;
+      }
+      footer {
+        font-size: 0.75rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>
+      Selamat Datang di Portal Pengembangan Kompetensi Diri<br>
+      <span style="font-weight:400;">MENUJU PEMBELAJARAN MENDALAM UNTUK PENDIDIKAN INDONESIA YANG TERUS BERTUMBUH</span>
+    </h1>
+
+    <div class="button-container">
+      <a href="https://andesofiani.github.io/pemetaan-profil-pola-pikir/" class="btn">POLA PIKIR</a>
+      <a href="https://andessta.github.io/supervisi/" class="btn">SUPERVISI</a>
+      <a href="#" class="btn" onclick="alert('Halaman KELOMPOK masih dalam pengembangan.')">KELOMPOK</a>
+      <a href="#" class="btn" onclick="alert('Halaman TAKSONOMI masih dalam pengembangan.')">TAKSONOMI</a>
+      <a href="#" class="btn" onclick="alert('Halaman LAINNYA masih dalam pengembangan.')">LAINNYA</a>
+    </div>
+  </main>
+
+  <footer>© 2025 Portal Pengembangan Kompetensi Diri</footer>
+</body>
+</html>
